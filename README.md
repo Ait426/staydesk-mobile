@@ -3,5 +3,5 @@
 Deployment artifacts for the StayDesk mobile room-inspection PWA. No server secrets are stored here.
 
 - Source: https://github.com/Ait426/staydesk
-- Source commit: cfec854c2eb281965eb79f27a7bdaed8d1faa413
+- Source commit: 0feb47926e6a61282a638e66086b7fb688488b31
 - Provenance: deploy-manifest.json
