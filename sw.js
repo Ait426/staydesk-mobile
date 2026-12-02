@@ -1,6 +1,6 @@
-const CACHE_NAME = 'staydesk-inspection-v26'
+const CACHE_NAME = 'staydesk-inspection-v27'
 const APP_ROOT = self.registration.scope
-const APP_SHELL = ['', 'index.html', 'manifest.webmanifest', 'inspection-icon.svg', 'inspection-icon-180.png', 'inspection-icon-192.png', 'inspection-icon-512.png'].map((path) => new URL(path, APP_ROOT).href)
+const APP_SHELL = ['', 'index.html', 'manifest.webmanifest', 'inspection-icon.svg', 'inspection-icon-180.png', 'inspection-icon-192.png', 'inspection-icon-512.png', 'inspection-icon-maskable-512.png'].map((path) => new URL(path, APP_ROOT).href)
 
 self.addEventListener('install', (event) => {
   event.waitUntil(caches.open(CACHE_NAME).then((cache) => cache.addAll(APP_SHELL)))

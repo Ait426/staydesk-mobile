@@ -1,13 +1,13 @@
 {
-  "name": "스테이데스크 객실 점검",
-  "short_name": "객실 점검",
+  "name": "스테이데스크",
+  "short_name": "스테이데스크",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
   "background_color": "#f3f6fa",
   "theme_color": "#173b67",
   "lang": "ko",
-  "description": "객실 인스펙션 현장용 모바일 앱",
+  "description": "스테이데스크 현장용 휴대폰 앱",
   "icons": [
     {
       "src": "inspection-icon-192.png",
@@ -19,7 +19,13 @@
       "src": "inspection-icon-512.png",
       "sizes": "512x512",
       "type": "image/png",
-      "purpose": "any maskable"
+      "purpose": "any"
+    },
+    {
+      "src": "inspection-icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
     }
   ]
 }

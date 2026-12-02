@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
   "sourceRepository": "Ait426/staydesk",
-  "sourceCommit": "1a6450645b202f0249878b3dd067ea2dd5f3859a",
+  "sourceCommit": "f2e2eb184948c4af8bb0a8790251a49b5aa32b9b",
   "targetRepository": "Ait426/staydesk-mobile",
   "projectRef": "frgodtmcfaloxxynbsex",
   "files": [
     {
-      "path": "assets/index-BJ7pEPSI.js",
-      "size": 619005,
-      "sha256": "2a5a3be5184f6aeb179ec351a7809431d11abd7bff7b5f73edaba943821ad223"
+      "path": "assets/index-Ca_6Xo4_.js",
+      "size": 619015,
+      "sha256": "c5e722b1d3b442a9ac9f04d5c9dab33e506d9612f1e5ef183fb780dd28183490"
     },
     {
       "path": "assets/index-Cz1ndttK.css",
@@ -22,38 +22,43 @@
     },
     {
       "path": "index.html",
-      "size": 1618,
-      "sha256": "dd8852dd30593dd78de8c3480b291051bee432ca6d133b781072c3f8a5eaa87a"
+      "size": 1609,
+      "sha256": "2776854fa6607be009c35b46db7f8851c779c65f2a329a09db43d88bc051f106"
     },
     {
       "path": "inspection-icon-180.png",
-      "size": 1712,
-      "sha256": "0f6e3ad32c4523251a6ff1cfc68be8abb6b56600f012600053b4b1da39f9c711"
+      "size": 1954,
+      "sha256": "7e0cdb9d0abde0e93ff47225e2ab209fd2a5ab3b56eb82a411813e3c5506408e"
     },
     {
       "path": "inspection-icon-192.png",
-      "size": 1845,
-      "sha256": "74c70bf99dcaf85d34e58c114432d8e473937f00595b5420cf6473fb3d4c7f49"
+      "size": 3259,
+      "sha256": "fa585c0b21c3d84c07ee383147d315db58fa494656166d6bdacba1836edd022d"
     },
     {
       "path": "inspection-icon-512.png",
-      "size": 6206,
-      "sha256": "f79d744a2c02ab829357d874c61d8c8053d906f43a9e9a485037845c9d8b4461"
+      "size": 9744,
+      "sha256": "c11f5487ca79016b773d5cd5c491ed6b74a8cb9f26cef1e9d05509a9c7649158"
+    },
+    {
+      "path": "inspection-icon-maskable-512.png",
+      "size": 5113,
+      "sha256": "7d033bc587f528036607db32306ecd460fcbbe593ce8d6b54048671d3553eec0"
     },
     {
       "path": "inspection-icon.svg",
-      "size": 577,
-      "sha256": "017fef63381b44c25ed69284799555714f5629b5cdfc2243afa231d26c65c8dc"
+      "size": 531,
+      "sha256": "043e138076dfd794640bbd067fb52b2ae31315105fdc16430d9e0f58fb07dea1"
     },
     {
       "path": "manifest.webmanifest",
-      "size": 572,
-      "sha256": "2c7b5c32078070f90241e02434ab34ea7eae6f2e1b4022d8ffe1c6fc77d62094"
+      "size": 696,
+      "sha256": "2254342b2f29b8b1040374c56b0a49d9b3efc1e2ab79495291254ff718bc21b8"
     },
     {
       "path": "sw.js",
-      "size": 1251,
-      "sha256": "7754e19ff66ec6f8b0361071588cea6ab519d3dcf8a83e5e97cbcc6cf9100aae"
+      "size": 1287,
+      "sha256": "4f4722f26e7a54d7680fe7c9538222917c687f3789be0a2d4065365f7f662fa7"
     }
   ]
 }
