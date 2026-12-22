@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
   "sourceRepository": "Ait426/staydesk",
-  "sourceCommit": "1c064d4ccf0c4d4990b4433e562a5c2b87b233fa",
+  "sourceCommit": "c7e604b8be6745023b1d511c341e4b218a326629",
   "targetRepository": "Ait426/staydesk-mobile",
   "projectRef": "frgodtmcfaloxxynbsex",
   "files": [
     {
-      "path": "assets/index-7S6CxaPB.css",
-      "size": 65784,
-      "sha256": "d0089544da9ce73107b0fcdf59184fc1d003cce250b5754d2d12300457073f8b"
+      "path": "assets/index-D7buy6FA.css",
+      "size": 75864,
+      "sha256": "a8c7b10b5f875e640f43109da00909cb2b52160136c6ef75f517d84ea8aa0ca1"
     },
     {
-      "path": "assets/index-BaD-NEkY.js",
-      "size": 684287,
-      "sha256": "161e0bafd39f865fce389cdbb2708253a65f26e2830544a8609fc725f4c5bdc2"
+      "path": "assets/index-DcAEFlFe.js",
+      "size": 714094,
+      "sha256": "989901095e8a68112859fe1e9ee8bdaf4c696b6f01e40715c9883f5b11a41922"
     },
     {
       "path": "assets/scan-worker-Dz5K7mht.js",
@@ -23,7 +23,7 @@
     {
       "path": "index.html",
       "size": 1609,
-      "sha256": "bdd5151a3f79acc153754dd2ccffa4c1c083f51449bfce7dcbc44f1f97f2ea15"
+      "sha256": "f179a33589b2dc07fa47ba479066da8d2a51b05eb8dc8504f491b292e5e803a3"
     },
     {
       "path": "inspection-icon-180.png",
@@ -58,7 +58,7 @@
     {
       "path": "sw.js",
       "size": 1287,
-      "sha256": "9f06fd4be1ee8bf1c297f5c7cd5d46080bf0214198aa11edc989f7a6aee120d4"
+      "sha256": "0a5ebde411dd109d506a2a20d80a4e9879a674f073306b790aba161446d7a4d6"
     }
   ]
 }
