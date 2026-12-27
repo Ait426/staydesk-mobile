@@ -1,4 +1,4 @@
-const CACHE_NAME = 'staydesk-inspection-v36'
+const CACHE_NAME = 'staydesk-inspection-v37'
 /** 누른 알림이 열 곳을 앱에 넘기는 자리 — src/push/push-open.ts와 이름이 같아야 한다 */
 const OPEN_CACHE = 'staydesk-push-open'
 /** 받은 글꼴 조각을 두는 자리 — 앱이 새로 나와도 지우지 않는다(다시 받지 않게) */
