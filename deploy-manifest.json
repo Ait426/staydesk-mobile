@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "sourceRepository": "Ait426/staydesk",
-  "sourceCommit": "e141b0cbc0111dac5deeeec72117fd31c0b203eb",
+  "sourceCommit": "4875f60f2d968441608a2fd9981939d03790dcf7",
   "targetRepository": "Ait426/staydesk-mobile",
   "projectRef": "frgodtmcfaloxxynbsex",
   "files": [
@@ -11,9 +11,9 @@
       "sha256": "4b517fdf2335658ba4dbafbba98e723387d0144b5fddf0fae1c1816f09428595"
     },
     {
-      "path": "assets/index-CeHDQI31.js",
-      "size": 955600,
-      "sha256": "0e5f04c8af01892154939f5cabe8ee22675e2ef6d85e93c8116f98a481e138ea"
+      "path": "assets/index-C-_px7-F.js",
+      "size": 955683,
+      "sha256": "ba508b92b6fec74388c78e869be0477dc840e976466e94bc1a2e58d5286cd43b"
     },
     {
       "path": "assets/PretendardVariable.subset.0-BHUkWNFR.woff2",
@@ -483,7 +483,7 @@
     {
       "path": "index.html",
       "size": 1632,
-      "sha256": "0fc58b14ca825504b87eec6fe4069c8c00916e3b16c3779c6a78a058e9e64306"
+      "sha256": "70e1ffd4465b89ca542de54dc62c8f7ffe873eba63bf0be4182f5603f62837f9"
     },
     {
       "path": "inspection-icon-180.png",
@@ -518,7 +518,7 @@
     {
       "path": "sw.js",
       "size": 6132,
-      "sha256": "4a96af38a631eb7232c1f114aff9a10bee38e18007a4b8e1c36fd0de248031c5"
+      "sha256": "86b356081807ec49c999e565b2fed7c91b910308e19682ba0dbe2e84e8543ad8"
     }
   ]
 }
