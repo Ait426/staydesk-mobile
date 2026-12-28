@@ -1,4 +1,4 @@
-const CACHE_NAME = 'staydesk-inspection-v40'
+const CACHE_NAME = 'staydesk-inspection-v41'
 /** 누른 알림이 열 곳을 앱에 넘기는 자리 — src/push/push-open.ts와 이름이 같아야 한다 */
 const OPEN_CACHE = 'staydesk-push-open'
 /** 받은 글꼴 조각을 두는 자리 — 앱이 새로 나와도 지우지 않는다(다시 받지 않게) */
@@ -163,20 +163,31 @@ self.addEventListener('push', (event) => {
   // 안드로이드 위쪽 줄의 작은 아이콘은 색을 버리고 모양만 쓴다 — 네모 바탕이 있는 앱 아이콘을 주면 흰 네모로 보인다
   const badge = new URL('inspection-badge-96.png', APP_ROOT).href
   // renotify — 같은 글에 또 온 알림도 소리를 낸다. 빼면 앞의 것이 소리 없이 바뀌기만 한다(이름표 없이 주면 오류)
-  event.waitUntil(Promise.all([
-    self.registration.showNotification(title, { body, ...(tag ? { tag, renotify: true } : {}), icon, badge, data: { open } }),
-    ringShown()
-  ]))
+  // silent — 앱 화면이 효과음을 냈으면 휴대폰 알림음은 내지 않는다(겹쳐 들리지 않게)
+  event.waitUntil(ringShown().then((rang) => self.registration.showNotification(title, {
+    body, ...(tag ? { tag, renotify: true } : {}), ...(rang ? { silent: true } : {}), icon, badge, data: { open }
+  })))
 })
 
-/** 앱을 보고 있으면 그 화면에 효과음을 내라고 알린다(src/push/push-sound.ts). 못 알려도 알림은 뜬다 */
+/** 화면이 효과음을 시작할 때까지 주는 시간 / 그 답을 기다리는 시간. 답이 늦은 화면이 뒤늦게 울려 겹치지 않게 앞의 것이 더 짧다 */
+const RING_START_MS = 600
+const RING_WAIT_MS = 1000
+
+/** 앱을 보고 있으면 그 화면에 효과음을 부탁한다(src/push/push-sound.ts). 정말 울렸을 때만 true — 아니면 휴대폰 알림음이 난다 */
 async function ringShown() {
   try {
     const windows = await self.clients.matchAll({ type: 'window', includeUncontrolled: true })
     const shown = windows.find((client) => client.url.startsWith(APP_ROOT) && client.visibilityState === 'visible')
-    if (shown) shown.postMessage({ type: 'staydesk-ring' })
+    if (!shown) return false
+    const { port1, port2 } = new MessageChannel()
+    return await new Promise((resolve) => {
+      const timer = setTimeout(() => resolve(false), RING_WAIT_MS)
+      port1.onmessage = (event) => { clearTimeout(timer); resolve(event.data === true) }
+      shown.postMessage({ type: 'staydesk-ring', by: Date.now() + RING_START_MS }, [port2])
+    })
   } catch (error) {
-    warn('보고 있는 화면에 효과음을 알리지 못했습니다', error)
+    warn('보고 있는 화면에 효과음을 부탁하지 못했습니다', error)
+    return false
   }
 }
 
