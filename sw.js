@@ -1,11 +1,11 @@
-const CACHE_NAME = 'staydesk-inspection-v37'
+const CACHE_NAME = 'staydesk-inspection-v38'
 /** 누른 알림이 열 곳을 앱에 넘기는 자리 — src/push/push-open.ts와 이름이 같아야 한다 */
 const OPEN_CACHE = 'staydesk-push-open'
 /** 받은 글꼴 조각을 두는 자리 — 앱이 새로 나와도 지우지 않는다(다시 받지 않게) */
 const FONT_CACHE = 'staydesk-font-1'
 const APP_ROOT = self.registration.scope
 const OPEN_KEY = new URL('__push-open', APP_ROOT).href
-const APP_SHELL = ['', 'index.html', 'manifest.webmanifest', 'inspection-icon.svg', 'inspection-icon-180.png', 'inspection-icon-192.png', 'inspection-icon-512.png', 'inspection-icon-maskable-512.png'].map((path) => new URL(path, APP_ROOT).href)
+const APP_SHELL = ['', 'index.html', 'manifest.webmanifest', 'inspection-icon.svg', 'inspection-icon-180.png', 'inspection-icon-192.png', 'inspection-badge-96.png', 'inspection-icon-512.png', 'inspection-icon-maskable-512.png'].map((path) => new URL(path, APP_ROOT).href)
 
 self.addEventListener('install', (event) => {
   event.waitUntil(caches.open(CACHE_NAME).then((cache) => cache.addAll(APP_SHELL)))
@@ -84,7 +84,9 @@ function readPush(event) {
 self.addEventListener('push', (event) => {
   const { title, body, tag, open } = readPush(event)
   const icon = new URL('inspection-icon-192.png', APP_ROOT).href
-  event.waitUntil(self.registration.showNotification(title, { body, ...(tag ? { tag } : {}), icon, badge: icon, data: { open } }))
+  // 안드로이드 위쪽 줄의 작은 아이콘은 색을 버리고 모양만 쓴다 — 네모 바탕이 있는 앱 아이콘을 주면 흰 네모로 보인다
+  const badge = new URL('inspection-badge-96.png', APP_ROOT).href
+  event.waitUntil(self.registration.showNotification(title, { body, ...(tag ? { tag } : {}), icon, badge, data: { open } }))
 })
 
 /** 열 곳을 잠깐 적어 둔다 — 아이폰은 꺼진 앱을 알림으로 열 때 주소를 주지 않고 첫 화면만 여는 일이 있다 */

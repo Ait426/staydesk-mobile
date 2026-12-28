@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "sourceRepository": "Ait426/staydesk",
-  "sourceCommit": "cf98f73a2d744a6a54c317778798d31c2a505490",
+  "sourceCommit": "661e064dfad51dd8229caf95bc473bcc0b45ee44",
   "targetRepository": "Ait426/staydesk-mobile",
   "projectRef": "frgodtmcfaloxxynbsex",
   "files": [
@@ -11,9 +11,9 @@
       "sha256": "4b517fdf2335658ba4dbafbba98e723387d0144b5fddf0fae1c1816f09428595"
     },
     {
-      "path": "assets/index-DqOb_MAo.js",
-      "size": 958457,
-      "sha256": "4072873ca86c59a9d84c037259281ef460980592b08f547cf00dfd65ffb12ae7"
+      "path": "assets/index-DBovfhxd.js",
+      "size": 958474,
+      "sha256": "3c40036f60483264efca6040fa9f00748aba3c6f5b3600ebfb52c8cb17f00036"
     },
     {
       "path": "assets/PretendardVariable.subset.0-BHUkWNFR.woff2",
@@ -483,7 +483,12 @@
     {
       "path": "index.html",
       "size": 1632,
-      "sha256": "4f2ddd5c860c3856fcf2e0636c306bba6ef6c74c2f89ff4d73721c633f1ca22b"
+      "sha256": "60ffb8c1a4c6c131155dfb989ad4008112a938db5e576bbc0b44e315c76aebb1"
+    },
+    {
+      "path": "inspection-badge-96.png",
+      "size": 1007,
+      "sha256": "f2c100766f201e4d106f57320ae0348636be08f585b82bdd586110e19081b175"
     },
     {
       "path": "inspection-icon-180.png",
@@ -517,8 +522,8 @@
     },
     {
       "path": "sw.js",
-      "size": 6132,
-      "sha256": "1b9baaa3816a17cf404feacf7fda27d58cd773364948d0f18399e3ea87161018"
+      "size": 6386,
+      "sha256": "4bde9451f8f7ae95962190275b33e58f60abcb6067486bd02ca8357104b8085c"
     }
   ]
 }
