@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "sourceRepository": "Ait426/staydesk",
-  "sourceCommit": "b2cd1c06e4e8e603a323765406f46a5106360a85",
+  "sourceCommit": "2fd0c801bd7de7ad91fd4efac53da66112d4de39",
   "targetRepository": "Ait426/staydesk-mobile",
   "projectRef": "frgodtmcfaloxxynbsex",
   "files": [
@@ -31,14 +31,14 @@
       "sha256": "b8b6499a2adf901940a1e27e76058d5d79bdf61de0c3c6644a386df769006b2d"
     },
     {
-      "path": "assets/index-9evf2VsR.js",
-      "size": 1133011,
-      "sha256": "719ee738394439c6bcfca116dddeb5306443f8d7a0162a67023df9a8edd48efd"
+      "path": "assets/index-C_SpcEI2.js",
+      "size": 1162381,
+      "sha256": "68f14df86e2fb1344945c6002b8e6798557359b5b77da301e3ce6dfa29313c01"
     },
     {
-      "path": "assets/index-wZjoGgbl.css",
-      "size": 143348,
-      "sha256": "c6dc397210e89155123506dc20f5693e7651d47eac4357a197d2f54e924afa69"
+      "path": "assets/index-DUrv4OYV.css",
+      "size": 144355,
+      "sha256": "fbccb0e4258cb3b355af6befd7c457d976aff3f1ef62d3e5f8a0cd007131a502"
     },
     {
       "path": "assets/knock-mdFqdA86.mp3",
@@ -533,7 +533,7 @@
     {
       "path": "index.html",
       "size": 1632,
-      "sha256": "91b52bbaeb9a4b0d2d5f52772dd0af0ebe8a90bc4effa0cafb9c50cd33336e98"
+      "sha256": "80633bf4758a5c5b34f526c3f507d42e782bd51fb6e850d35871ec1776eaaa0e"
     },
     {
       "path": "inspection-badge-96.png",
@@ -573,7 +573,7 @@
     {
       "path": "sw.js",
       "size": 13132,
-      "sha256": "f0ab58c8174e2689b5627bf0ddfe7eda56fbefae612f1aeedf12f87e0a602b9a"
+      "sha256": "a2feecc7a81985e65b3b5de48baddb5c6953db10cb6e99656f1934f6348a7dd2"
     }
   ]
 }
